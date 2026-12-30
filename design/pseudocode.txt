@@ -1,0 +1,44 @@
+START
+    OUTPUT program name, client name and group number
+
+    OUTPUT "Enter member shareholding (UGX)"
+    INPUT shareholding
+
+    IF shareholding is not a whole number OR
+       shareholding < 100000 OR shareholding > 100000000 THEN
+        OUTPUT "Rejected: Shareholding must be a whole number from
+                100,000 to 100,000,000 UGX. No slip is printed."
+        END
+    END IF
+
+    OUTPUT "Does the member have arrears? (1 = yes, 0 = no)"
+    INPUT arrears
+
+    IF arrears is not a whole number OR
+       (arrears is not equal to 1 AND arrears is not equal to 0) THEN
+        OUTPUT "Rejected: Member has arrears must be 1 or 0.
+                No slip is printed."
+        END
+    END IF
+
+    IF shareholding <= 999999 THEN
+        dividend_rate = 5
+    ELSE IF shareholding >= 1000000 AND shareholding <= 4999999 THEN
+        dividend_rate = 8
+    ELSE
+        dividend_rate = 12
+    END IF
+
+    dividend = shareholding * dividend_rate / 100
+
+    IF arrears = 0 THEN
+        bonus = 20000
+    ELSE
+        bonus = 0
+    END IF
+
+    total_paid = dividend + bonus
+
+    OUTPUT shareholding, dividend_rate, dividend, bonus, total_paid
+    OUTPUT clear dividend slip
+END
