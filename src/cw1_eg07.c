@@ -21,7 +21,7 @@ int main(void)
 	printf("-----------------------------------------------------------------------------------------\n");
 	printf("                   SACCO DIVIDEND CALC\n");
 	printf("                   EVENING GROUP 7 \n");
-	printf("                   CASE 23 -VERION E\n");
+	printf("                   CASE 23 - VERSION E\n");
 	printf("                   CLIENT : SACCO AGENT\n");
 	printf("-----------------------------------------------------------------------------------------\n");
 	
@@ -31,20 +31,27 @@ int main(void)
 		return 1;
 	}
 	if (shareholding < MIN_SHAREHOLDING || shareholding > MAX_SHAREHOLDING){
-		printf("ERROR!!!: SHAREHOLDING MUST BE BETWEEN %s 100000 AND %s 100000000.", currency, currency);
+		printf("ERROR!!!: SHAREHOLDING MUST BE BETWEEN %s 100000 AND %s 100000000\n.", currency, currency);
 		 return 1;
 	}
-    printf("As a member do you have any outstanding arrears? Enter 1 for YES and 0 for NO");
-	if (scanf("%d\n",&arrears)!=1 || arrears < 0 || arrears > 1){
-		printf("ERROR!!!: INVALID INPUT. ENTER 1 FOR YES AND 0 FOR NO");
+    printf("Does the member have any outstanding arrears.Enter 1 for YES or 0 for NO\n");
+	if (scanf("%d",&arrears)!=1){
+		printf("ERROR!!!: INVALID VALUE. ARREARS MUST BE A NUMBER\n");
 		return 1;
 	}
-	if(scanf("%d\n",&arrears)!=1 ){
+	
+	if(arrears != 0 && arrears !=1){
+		printf("ERROR!!!: ARREARS MUST EITHER BE 1(YES) OR 0(NO)");
+		return 1;
+	}
+	
+	if(arrears == 0){
 		bonus = 20000;
 	}
 	else{
 		bonus = 0;
 	}
+	
 	if (shareholding >= 100000 && shareholding <= 999999){
         rate = 5;
    }
@@ -54,8 +61,10 @@ int main(void)
    else{
         rate = 12;
    }
-	dividend = shareholding * rate / 100;
+   
+	dividend = shareholding * (rate/100.0);
     total_payment = dividend + bonus;
+    
     return 0;
 }
 
