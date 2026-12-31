@@ -1,0 +1,22 @@
+Name: Lwebuga Aloyzious
+Reg_number: VU-BSF-2607-0003-EVE
+Role: Group leader and Repository Manager
+
+What I produced:
+	- I created the main group repository
+	- Setup the project file structure
+	- Taught the github workflow we used
+	- Reviewed and merged the pull requests made
+	- Proposed logic for checking input validility
+My main commits (short commit IDs):
+	c2a92a3  Initial commit
+	2cbdc66  setting up initial file structure
+	8bf2bcd  made the source file
+	ae806d1	 Fixed syntax errors , seperated arrear check , removed scanf() on check for bonus validity
+	36e40d9  Merge pull request #2 from lwebugaAloysius/edrone-flowchart
+	e456853  Merge pull request #3 from lwebugaAloysius/aloyzious-make-source-file
+	475442b  Merge pull request #4 from lwebugaAloysius/Daniella-psuedocode
+	5ff7b9d  Merge pull request #5 from lwebugaAloysius/shalom-variables-shareholding-input
+	e4723df	 Merge pull request #6 from lwebugaAloysius/Vanessa-shareholdingcheck-arrearcheck
+	cf2f967  Merge pull request #7 from lwebugaAloysius/aloyzious-fix-syntax-and-format
+	
