@@ -30,6 +30,33 @@ int main(void)
 		printf("ERROR!!!: INVALID VALUE. SHAREHOLDING MUST BE A VALID NUMBER\n");
 		return 1;
 	}
-
+	if (shareholding < MIN_SHAREHOLDING || shareholding > MAX_SHAREHOLDING){
+		printf("ERROR!!!: SHAREHOLDING MUST BE BETWEEN %s 100000 AND %s 100000000.", currency, currency);
+		 return 1;
+	}
+    printf("As a member do you have any outstanding arrears? Enter 1 for YES and 0 for NO");
+	if (scanf("%d\n",&arrears)!=1 || arrears < 0 || arrears > 1){
+		printf("ERROR!!!: INVALID INPUT. ENTER 1 FOR YES AND 0 FOR NO");
+		return 1;
+	}
+	if(scanf("%d\n",&arrears)!=1 ){
+		bonus = 20000;
+	}
+	else{
+		bonus = 0;
+	}
+	if (shareholding >= 100000 && shareholding <= 999999){
+        rate = 5;
+   }
+   else if (shareholding >= 1000000 && shareholding <= 4999999){
+        rate = 8;
+   }
+   else{
+        rate = 12;
+   }
+	dividend = shareholding * rate / 100;
+    total_payment = dividend + bonus;
     return 0;
 }
+
+
