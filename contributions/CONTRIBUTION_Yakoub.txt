@@ -1,0 +1,7 @@
+Name: MUBIRU YAKOUB
+Reg no: VU-BSF-2607-4883-EVE
+Role: Coder
+What i produced:
+   -Added conditional for the rate value,  dividend and total payment calculations,  made the final receipt format
+My main commits 
+    491c97b Added conditional for the rate value,  dividend and total payment calculations,  made the final receipt format
