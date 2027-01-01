@@ -8,7 +8,7 @@ int main(void)
 	float dividend;
 	float total_payment;
 	int bonus;
-	
+	const char *shareholding_band;
 	
 	char currency [4] = "UGX";
 	
@@ -64,10 +64,26 @@ int main(void)
    
 	dividend = shareholding * (rate/100.0);
     total_payment = dividend + bonus;
+    
+    if (shareholding <=999999)
+    {
+    	shareholding_band = "UGX 100,000-999,999";
+	}
+	else if (shareholding <=4999999)
+	{
+		 shareholding_band ="UGX 1,000,000-4,999,999";
+	}
+    else
+    {
+    	shareholding_band = "UGX 5,000,000-1,000,000";
+	}
+    
+    
     printf("-------------------------------------------------------------------------------------\n");
     printf("                   SACCO PAYMENT                           \n");
     printf("-------------------------------------------------------------------------------------\n");
     printf("SHAREHOLDING AMOUNT: %s %d\n", currency, shareholding);
+    printf("SHAREHOLDING BAND: %s\n",shareholding_band);
     printf("DIVIDEND RATE:%d%%\n",rate);
     printf("DIVIDEND EARNED: %s %.2f\n", currency, dividend);
     if (arrears == 0)
