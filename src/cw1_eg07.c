@@ -64,7 +64,17 @@ int main(void)
    
 	dividend = shareholding * (rate/100.0);
     total_payment = dividend + bonus;
-    
+    printf("-------------------------------------------------------------------------------------\n");
+    printf("                   SACCO PAYMENT                           \n");
+    printf("-------------------------------------------------------------------------------------\n");
+    printf("SHAREHOLDING AMOUNT: %s %d\n", currency, shareholding);
+    printf("DIVIDEND RATE:%d%%\n",rate);
+    printf("DIVIDEND EARNED: %s %.2f\n", currency, dividend);
+    printf("HAS ARREAR: %s\n", arrears == 1 ? "YES" : "NO");
+    printf("BONUS: %s %d\n", currency, bonus);
+    printf("------------------------------------------------------------\n");
+    printf("TOTAL PAYMENT: %s %.2f\n", currency, total_payment);
+    printf("------------------------------------------------------------\n");
     return 0;
 }
 
