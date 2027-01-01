@@ -1,0 +1,9 @@
+Name:          Nakaggwa Edrone
+Reg. number:   VU-BCS-2607-2916-EVE
+Role:          Flow chart designer
+What i produced: 
+ I designed the flow chart.
+
+MY MAIN COMMITS
+
+c35399f added flowchart
