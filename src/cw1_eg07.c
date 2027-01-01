@@ -70,7 +70,16 @@ int main(void)
     printf("SHAREHOLDING AMOUNT: %s %d\n", currency, shareholding);
     printf("DIVIDEND RATE:%d%%\n",rate);
     printf("DIVIDEND EARNED: %s %.2f\n", currency, dividend);
-    printf("HAS ARREAR: %s\n", arrears == 1 ? "YES" : "NO");
+    if (arrears == 0)
+{
+    printf("ARREAR STATUS: No arrears\n");
+    printf("BOUNUS ELIGIBILITY: Qualified\n");
+}
+else
+{
+    printf("ARREAR STATUS: Has arrears\n");
+    printf("BOUNUS ELIGIBILITY: Not qualified\n");
+}
     printf("BONUS: %s %d\n", currency, bonus);
     printf("------------------------------------------------------------\n");
     printf("TOTAL PAYMENT: %s %.2f\n", currency, total_payment);
