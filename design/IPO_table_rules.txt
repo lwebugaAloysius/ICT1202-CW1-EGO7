@@ -1,0 +1,20 @@
+          THE IPO TABLE
+INPUT              
+share holder amount
+arrear (1 or 0)
+
+PROCESS
+dividend = shareholding*rate
+has arrear ?  bonus
+total= dividend + bonus
+
+OUTPUT
+dividend
+total
+arrear
+bonus
+
+Rules
+dividend rates : dividend = shareholding * rate
+Shareholding amount must be between 100,000 and 100,000,000
+If the client has an arrear they have no bonus of 20,000

@@ -1,0 +1,11 @@
+Name:       Babirye Shalom
+Reg Number: VU-BSF-2607-1109-EVE
+Role:       Coder
+What I Produced:
+ - Program setup and variable declaration for the SACCO Dividend calculator including standard I/O setup, main function, shareholding/dividend fields, UGX currency and shareholding bounds.
+ - Console header banner displaying the SACCO Dividend calculator title.
+ - Shareholding input prompt and validation in UGX, checking for valid integer entry and exiting with an error message when invalid.
+
+My main commits (short commit IDs)
+464e442 Initialized variables and added inputs for shareholding amount. 
+ 
