@@ -1,0 +1,9 @@
+Name:         Namubiru Daniellah
+Reg. number:  VU-BCS-2607-0982-EVE
+Role:         Problem analyst
+What I produced:
+   -The Input-Process-Output table and rules (The IPO table and rules)
+   -The pseudocode (design/pseudocode.txt)
+My main commits 
+9250495 Added the pseudocode file
+
