@@ -1,0 +1,7 @@
+Name: Kankiriho Lauben
+Reg.  VU-BCS-2607-0937-EVE
+Role: Documenter
+What i produced:
+   -I wrote the README file
+My main commits (short commit IDs):
+  740fcbb  wrote a README file
