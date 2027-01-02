@@ -3,7 +3,7 @@ ICT 1202 PROGRAMMING FUNDAMENTALS COURSEWORK ONE
 
 REPOSITORY AND FINAL VERSION
 GitHub repository: https://github.com/lwebugaAloysius/ICT1202-CW1-EGO7.git
-Final tag: 
+Final tag: cw1-final
 Full commit ID: 
 
 GROUP AND CASE DETAILS
