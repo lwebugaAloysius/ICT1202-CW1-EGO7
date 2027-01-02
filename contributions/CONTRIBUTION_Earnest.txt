@@ -1,0 +1,10 @@
+Name: MUGAIGA EARNEST
+Reg Number: VU-BIT-2607-0728-EVE
+Role: Documentor
+
+What I Produced:
+- DESIGN_DECISIONS document
+- Project documentation
+
+My main commits (short commit IDs)
+8c3d857
