@@ -1,0 +1,91 @@
+SACCO DIVIDEND CALCULATOR
+Case 23, Version E
+
+1. INPUT VALIDATION BEFORE CALCULATION
+
+Chosen approach:
+The program checks the shareholding and arrears status before performing
+any calculations. Shareholding must be a whole number between UGX 100,000
+and UGX 100,000,000 inclusive. Arrears status must be either 1 or 0.
+If an input is invalid, the program displays a rejection message and ends
+without printing a payment slip.
+
+Alternative considered:
+Allowing the program to calculate with the entered values and displaying
+an error afterwards.
+
+Reason:
+Invalid information should not produce a dividend or payment slip.
+Checking the inputs first protects the accuracy of the result and follows
+the client's rules.
+
+
+2. USING IF / ELSE IF TO SELECT THE DIVIDEND BAND
+
+Chosen approach:
+The program uses an if / else if / else decision structure to select the
+correct dividend rate based on the member's shareholding.
+
+Alternative considered:
+Using separate independent if statements for each shareholding band.
+
+Reason:
+The shareholding bands are mutually exclusive. An if / else if structure
+selects one rate and prevents more than one band from being applied.
+The boundaries are checked so that each valid shareholding receives the
+correct rate.
+
+3. CALCULATING THE DIVIDEND BEFORE ADDING THE BONUS
+
+Chosen approach:
+The program first calculates the dividend using the applicable rate.
+It then determines the bonus and adds the two amounts to obtain the
+total payment.
+
+Alternative considered:
+Combining the dividend and bonus calculations into one expression.
+
+Reason:
+Keeping the calculations separate makes each part of the SACCO's rule
+clear, easier to test and easier to explain on the payment slip.
+
+4. USING A SEPARATE DECISION FOR BONUS ELIGIBILITY
+
+Chosen approach:
+The program checks whether arrears is 0. If it is 0, the member receives
+UGX 20,000. If it is 1, the bonus is zero.
+
+Alternative considered:
+Including the arrears condition in the dividend-band decisions.
+
+Reason:
+The bonus is a separate rule from the dividend rate. A separate decision
+makes it clear that arrears affects bonus eligibility, not the dividend
+rate.
+
+5. USING A DETAILED PAYMENT SLIP AS AN EXTENSION
+
+Chosen approach:
+The output shows the shareholding band, dividend rate, dividend amount,
+arrears status, bonus eligibility, bonus amount and total payment.
+
+Alternative considered:
+Displaying only the dividend, bonus and total payment.
+
+Reason:
+A detailed slip helps the member understand how the final payment was
+calculated and gives the SACCO a clearer transaction record.
+
+6. DISPLAYING THE SHAREHOLDING BAND AND BONUS ELIGIBILITY
+
+Chosen approach:
+The program displays the shareholding band and explains whether the
+member qualified for the bonus.
+
+Alternative considered:
+Displaying only the numeric dividend rate and bonus amount.
+
+Reason:
+Descriptive information is easier for a member to understand. It makes
+the result more transparent and reduces confusion about why a particular
+rate or bonus was applied.
